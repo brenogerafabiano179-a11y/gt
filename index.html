@@ -708,6 +708,9 @@ h2.t{font-size:clamp(34px,3.9vw,60px);line-height:1.04;letter-spacing:-.04em}
 .track.t6 .stp .res{padding:10px 12px}
 .track.t6 .stp .res b{font-size:13.5px}
 .proc-note{margin-top:40px;display:flex;align-items:center;gap:10px;font-size:14.5px;color:var(--fg2);padding:16px 18px;border:1px solid var(--line);border-radius:8px;background:var(--s1)}
+.proc-note a{margin-left:auto;display:inline-flex;align-items:center;gap:6px;color:var(--em);font-weight:500;white-space:nowrap;transition:gap .25s var(--ease)}
+.proc-note a:hover{gap:10px}
+.proc-note a svg{width:15px;height:15px}
 .faq-wrap{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:clamp(40px,6vw,96px);align-items:start}
 .faq-wrap .p{margin-top:20px;max-width:32ch}
 .faq{border-top:1px solid var(--line)}
@@ -752,6 +755,7 @@ h2.t{font-size:clamp(34px,3.9vw,60px);line-height:1.04;letter-spacing:-.04em}
   .fq summary code{display:none}
   .fq p{padding:0 0 20px}
   .proc-note{align-items:flex-start}
+  .proc-note>span:not(.dot){flex:1 1 0;min-width:0}
 }
 
 
@@ -880,13 +884,16 @@ body.intro-lock{overflow:hidden}
   .model figure{min-height:300px}
   .pf{grid-template-columns:minmax(0,1fr)}
   .pf-msg{border-left:0;border-top:1px solid var(--line)}
-  .track{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:48px}
+  .track{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:36px}
+  .proc-note{margin-top:28px}
   .track::before,.track::after{display:none}
   .stp .gate{display:none}
 }
 @media (max-width:560px){
   .track{row-gap:22px!important}
   .model figure{min-height:210px}
+  .proc-note{flex-wrap:wrap}
+  .proc-note a{margin-left:20px;flex-basis:100%}
   .whys li{grid-template-columns:auto minmax(0,1fr) auto;align-items:center;padding:12px 14px}
   .whys span{font-size:13px}
   .whys b{margin-bottom:1px;font-size:15px}
@@ -896,7 +903,8 @@ body.intro-lock{overflow:hidden}
   .track .stp .node{grid-column:1;grid-row:1/span 3;width:44px;height:44px;font-size:15px}
   .track .stp h3{margin-top:8px;font-size:21px}
   .track .stp p{margin-top:6px}
-  .track .stp .res{margin-top:12px;padding:9px 12px;max-width:none}
+  .track .stp .res{margin-top:10px;padding:8px 12px;max-width:none;display:flex;gap:8px;align-items:baseline}
+  .track .stp .res b{margin-top:0}
   .fgrid{grid-template-columns:repeat(3,minmax(0,1fr))}
   .fgrid > div:first-child{grid-column:1 / -1}
   .fronts{grid-template-columns:repeat(2,minmax(0,1fr))}
@@ -1066,7 +1074,7 @@ body.intro-lock{overflow:hidden}
       <a href="#empresa">Empresa</a><a href="#solutions">Sob medida</a><a href="#products">Produtos</a><a href="#processo">Processo</a><a href="#contato">Contato</a>
     </nav>
     <div class="right">
-      <a class="btn btn-pri" href="https://wa.me/5511921097121?text=Ol%C3%A1%2C%20quero%20falar%20sobre%20um%20sistema%20para%20a%20minha%20empresa." target="_blank" rel="noopener">Iniciar projeto</a>
+      <a class="btn btn-pri" href="https://wa.me/5511921097121?text=Ol%C3%A1%21%20Conheci%20a%20Growthfy%20Tech%20pelo%20site%20e%20gostaria%20de%20conversar%20sobre%20o%20desenvolvimento%20de%20um%20sistema%20de%20gest%C3%A3o%20para%20minha%20empresa." target="_blank" rel="noopener">Conversar no WhatsApp</a>
       <button class="burger" id="burger" type="button" aria-label="Abrir menu" aria-expanded="false" aria-controls="mnav"><i></i><i></i></button>
     </div>
   </div>
@@ -1078,7 +1086,7 @@ body.intro-lock{overflow:hidden}
   <a class="it" href="#products">Produtos <span>GT—05</span></a>
   <a class="it" href="#processo">Processo <span>GT—06</span></a>
   <a class="it" href="#contato">Contato <span>GT—08</span></a>
-  <a class="btn btn-pri" href="https://wa.me/5511921097121?text=Ol%C3%A1%2C%20quero%20falar%20sobre%20um%20sistema%20para%20a%20minha%20empresa." target="_blank" rel="noopener">Iniciar projeto</a>
+  <a class="btn btn-pri" href="https://wa.me/5511921097121?text=Ol%C3%A1%21%20Conheci%20a%20Growthfy%20Tech%20pelo%20site%20e%20gostaria%20de%20conversar%20sobre%20o%20desenvolvimento%20de%20um%20sistema%20de%20gest%C3%A3o%20para%20minha%20empresa." target="_blank" rel="noopener">Conversar no WhatsApp</a>
 </nav>
 
 <main id="conteudo">
@@ -1099,7 +1107,7 @@ body.intro-lock{overflow:hidden}
       <h1 class="rv d1"><span class="l">Engenharia de sistemas.</span><span class="l">Tecnologia para <span class="grad">negócios.</span></span></h1>
       <p class="lead rv d2">Desenvolvemos sistemas de gestão sob medida e construímos produtos próprios para transformar operações em experiências digitais mais organizadas, inteligentes e eficientes.</p>
       <div class="cta rv d3">
-        <a class="btn btn-pri" href="https://wa.me/5511921097121?text=Ol%C3%A1%2C%20quero%20falar%20sobre%20um%20sistema%20sob%20medida%20para%20a%20minha%20empresa." target="_blank" rel="noopener">Conversar sobre um projeto
+        <a class="btn btn-pri" href="https://wa.me/5511921097121?text=Ol%C3%A1%21%20Conheci%20a%20Growthfy%20Tech%20pelo%20site%20e%20gostaria%20de%20conversar%20sobre%20o%20desenvolvimento%20de%20um%20sistema%20de%20gest%C3%A3o%20para%20minha%20empresa." target="_blank" rel="noopener">Conversar sobre um sistema
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
         <a class="btn btn-sec" href="#products">Conhecer nossos produtos</a>
       </div>
@@ -1163,7 +1171,7 @@ body.intro-lock{overflow:hidden}
           <h3>Growthfy Solutions</h3>
           <p>Sistema de gestão desenvolvido para a operação de uma empresa: seus processos, regras e relatórios.</p>
           <ul><li><b>Para</b> empresas com processos próprios</li><li><b>Contrato</b> por projeto, com escopo</li><li><b>Exemplo</b> a distribuidora da demonstração</li></ul>
-          <a class="lnk" href="https://wa.me/5511921097121?text=Ol%C3%A1%2C%20quero%20falar%20sobre%20um%20sistema%20sob%20medida%20para%20a%20minha%20empresa." target="_blank" rel="noopener">Conversar sobre um sistema <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+          <a class="lnk" href="https://wa.me/5511921097121?text=Ol%C3%A1%21%20Conheci%20a%20Growthfy%20Tech%20pelo%20site%20e%20gostaria%20de%20conversar%20sobre%20o%20desenvolvimento%20de%20um%20sistema%20de%20gest%C3%A3o%20para%20minha%20empresa." target="_blank" rel="noopener">Conversar sobre um sistema <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
         </article>
         <article class="rv d1 fa2">
           <span class="n"><span>Frente 02</span><span class="ftg">Assinatura</span></span>
@@ -1257,7 +1265,7 @@ body.intro-lock{overflow:hidden}
       <div class="demo-cap"><span>Distribuidora Norte é uma empresa fictícia · todos os dados são demonstrativos</span><span>Exemplo do tipo de sistema que a Growthfy desenvolve sob medida</span></div>
     </div>
 
-    <div style="margin-top:40px" class="rv"><a class="btn btn-pri" href="https://wa.me/5511921097121?text=Ol%C3%A1%2C%20quero%20falar%20sobre%20um%20sistema%20sob%20medida%20para%20a%20minha%20empresa." target="_blank" rel="noopener">Conversar sobre um sistema
+    <div style="margin-top:40px" class="rv"><a class="btn btn-pri" href="https://wa.me/5511921097121?text=Ol%C3%A1%21%20Conheci%20a%20Growthfy%20Tech%20pelo%20site%20e%20gostaria%20de%20conversar%20sobre%20o%20desenvolvimento%20de%20um%20sistema%20de%20gest%C3%A3o%20para%20minha%20empresa." target="_blank" rel="noopener">Conversar sobre um sistema
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
   </div>
 </section>
@@ -1425,7 +1433,7 @@ body.intro-lock{overflow:hidden}
       <li class="stp rv d2"><span class="node">03</span><h3>Desenvolvimento</h3><p>Construção por etapas, com cada entrega validada com a sua participação.</p><div class="res"><small>Resultado</small><b>Entregas validadas</b></div></li>
       <li class="stp rv d3"><span class="node">04</span><h3>Implantação e evolução</h3><p>Sistema disponibilizado e melhorias futuras avaliadas conforme o acordo.</p><div class="res"><small>Resultado</small><b>Sistema em uso</b></div></li>
     </ol>
-    <p class="proc-note rv"><span class="dot"></span>Prazos e investimento são definidos na proposta, depois do diagnóstico.</p>
+    <p class="proc-note rv"><span class="dot"></span><span>Prazo e investimento são definidos na proposta, após o diagnóstico.</span><a href="https://wa.me/5511921097121?text=Ol%C3%A1%21%20Conheci%20a%20Growthfy%20Tech%20pelo%20site%20e%20gostaria%20de%20conversar%20sobre%20o%20desenvolvimento%20de%20um%20sistema%20de%20gest%C3%A3o%20para%20minha%20empresa." target="_blank" rel="noopener">Começar pelo diagnóstico <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></p>
   </div>
 </section>
 
@@ -1465,7 +1473,7 @@ body.intro-lock{overflow:hidden}
         <h2 id="t-cont" class="rv">Vamos construir o próximo sistema da <span class="grad">sua empresa.</span></h2>
         <p class="p rv d1">Conte como sua operação funciona hoje. Vamos entender sua necessidade e avaliar a solução mais adequada.</p>
         <div class="btns rv d2">
-          <a class="btn btn-pri" href="https://wa.me/5511921097121?text=Ol%C3%A1%2C%20quero%20conversar%20com%20a%20Growthfy%20sobre%20um%20sistema." target="_blank" rel="noopener">Conversar com a Growthfy
+          <a class="btn btn-pri" href="https://wa.me/5511921097121?text=Ol%C3%A1%21%20Conheci%20a%20Growthfy%20Tech%20pelo%20site%20e%20gostaria%20de%20conversar%20sobre%20o%20desenvolvimento%20de%20um%20sistema%20de%20gest%C3%A3o%20para%20minha%20empresa." target="_blank" rel="noopener">Conversar com a Growthfy
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
           <small>Conversa pelo WhatsApp</small>
         </div>
@@ -1473,11 +1481,11 @@ body.intro-lock{overflow:hidden}
       <div class="how crop rv d1">
         <div class="how-h">Por onde começar</div>
         <div class="intents">
-          <a class="intent" href="https://wa.me/5511921097121?text=Ol%C3%A1%2C%20quero%20conversar%20sobre%20um%20sistema%20sob%20medida%20para%20a%20minha%20empresa." target="_blank" rel="noopener"><code>01 · Growthfy Solutions</code><b>Quero um sistema sob medida</b><span>Conversa inicial pelo WhatsApp sobre a sua operação.</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+          <a class="intent" href="https://wa.me/5511921097121?text=Ol%C3%A1%21%20Conheci%20a%20Growthfy%20Tech%20pelo%20site%20e%20gostaria%20de%20conversar%20sobre%20o%20desenvolvimento%20de%20um%20sistema%20de%20gest%C3%A3o%20para%20minha%20empresa." target="_blank" rel="noopener"><code>01 · Growthfy Solutions</code><b>Quero um sistema sob medida</b><span>Conversa inicial pelo WhatsApp sobre a sua operação.</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
           <a class="intent" href="https://www.getveliora.tech" target="_blank" rel="noopener"><code>02 · Growthfy Products</code><b>Quero conhecer o Veliora</b><span>Gestão para clínicas odontológicas. Teste grátis por 7 dias, sem cartão.</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
         </div>
         <ul class="chs">
-          <li><span class="k">WhatsApp</span><a class="v" href="https://wa.me/5511921097121?text=Ol%C3%A1%2C%20quero%20falar%20sobre%20um%20sistema%20para%20a%20minha%20empresa." target="_blank" rel="noopener">+55 11 92109-7121</a><button class="copy" type="button" data-copy="+55 11 92109-7121" aria-label="Copiar WhatsApp">Copiar</button></li>
+          <li><span class="k">WhatsApp</span><a class="v" href="https://wa.me/5511921097121?text=Ol%C3%A1%21%20Conheci%20a%20Growthfy%20Tech%20pelo%20site%20e%20gostaria%20de%20conversar%20sobre%20o%20desenvolvimento%20de%20um%20sistema%20de%20gest%C3%A3o%20para%20minha%20empresa." target="_blank" rel="noopener">+55 11 92109-7121</a><button class="copy" type="button" data-copy="+55 11 92109-7121" aria-label="Copiar WhatsApp">Copiar</button></li>
           <li><span class="k">Instagram</span><a class="v" href="https://www.instagram.com/growthfy.tech/" target="_blank" rel="noopener">@growthfy.tech</a><button class="copy" type="button" data-copy="@growthfy.tech" aria-label="Copiar Instagram">Copiar</button></li>
         </ul>
       </div>
@@ -1495,7 +1503,7 @@ body.intro-lock{overflow:hidden}
       </div>
       <div><h4>Navegação</h4><ul><li><a href="#empresa">Empresa</a></li><li><a href="#solutions">Sob medida</a></li><li><a href="#setores">Aplicações</a></li><li><a href="#products">Produtos</a></li><li><a href="#processo">Processo</a></li><li><a href="#contato">Contato</a></li></ul></div>
       <div><h4>Frentes</h4><ul><li><a href="#solutions">Growthfy Solutions</a></li><li><a href="#products">Growthfy Products</a></li><li><a href="https://www.getveliora.tech" target="_blank" rel="noopener">Veliora</a></li></ul></div>
-      <div><h4>Contato</h4><ul><li><a href="https://wa.me/5511921097121" target="_blank" rel="noopener">WhatsApp +55 11 92109-7121</a></li><li><a href="https://www.instagram.com/growthfy.tech/" target="_blank" rel="noopener">Instagram @growthfy.tech</a></li></ul></div>
+      <div><h4>Contato</h4><ul><li><a href="https://wa.me/5511921097121?text=Ol%C3%A1%21%20Conheci%20a%20Growthfy%20Tech%20pelo%20site%20e%20gostaria%20de%20conversar%20sobre%20o%20desenvolvimento%20de%20um%20sistema%20de%20gest%C3%A3o%20para%20minha%20empresa." target="_blank" rel="noopener">WhatsApp +55 11 92109-7121</a></li><li><a href="https://www.instagram.com/growthfy.tech/" target="_blank" rel="noopener">Instagram @growthfy.tech</a></li></ul></div>
     </div>
     <div class="fbot"><span>© 2026 Growthfy Tech. Todos os direitos reservados.</span><span class="r"><span class="bars" aria-hidden="true"><i></i><i></i><i></i></span>Sistemas de gestão · sob medida e produtos próprios</span></div>
   </div>
