@@ -13,7 +13,8 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sora:wght@200;300;400;500&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
-<link rel="preload" as="image" href="poster.jpg" fetchpriority="high">
+<link rel="preload" as="image" href="hero-growthfy-poster.webp" type="image/webp" media="(min-width:761px)" fetchpriority="high">
+<link rel="preload" as="image" href="hero-growthfy-poster-mobile.webp" type="image/webp" media="(max-width:760px)" fetchpriority="high">
 <style>
 /* =============================================================================
    GROWTHFY TECH — v4 · "Arquitetura em camadas"
@@ -824,8 +825,11 @@ h2.t{font-size:clamp(34px,3.9vw,60px);line-height:1.04;letter-spacing:-.04em}
 
 <!-- ================= 01 HERO ================= -->
 <section class="hero" id="inicio" aria-label="Apresentação">
-  <img class="poster" src="poster.jpg" alt="" width="1280" height="720" fetchpriority="high">
-  <video id="heroVideo" autoplay muted loop playsinline preload="metadata" poster="poster.jpg" aria-hidden="true"><source src="hero.mp4" type="video/mp4"></video>
+  <picture>
+    <source media="(max-width:760px)" srcset="hero-growthfy-poster-mobile.webp" type="image/webp">
+    <img class="poster" src="hero-growthfy-poster.webp" alt="" width="1280" height="720" fetchpriority="high" decoding="async">
+  </picture>
+  <video id="heroVideo" muted loop playsinline preload="none" aria-hidden="true" tabindex="-1" disablepictureinpicture data-src="hero-growthfy.mp4" data-src-mobile="hero-growthfy-mobile.mp4"></video>
   <div class="shade" aria-hidden="true"></div>
   <div class="gridlines" aria-hidden="true"></div>
   <div class="light" aria-hidden="true"></div>
@@ -1231,13 +1235,22 @@ h2.t{font-size:clamp(34px,3.9vw,60px);line-height:1.04;letter-spacing:-.04em}
   function icon(k){return '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">'+IC[k]+'</svg>';}
 
   /* ---------------- Vídeo do hero ---------------- */
+  /* Poster aparece na hora; o vídeo só é carregado depois da página (e nunca com movimento reduzido ou economia de dados). */
   var v=$('#heroVideo');
+  var saveData=!!(navigator.connection&&navigator.connection.saveData);
+  var vidOn=false;
   function ready(){ v.classList.add('ready'); }
-  v.addEventListener('playing',ready); v.addEventListener('loadeddata',ready);
-  function play(){ var p=v.play&&v.play(); if(p&&p.catch) p.catch(function(){}); }
-  if(reduce){ v.removeAttribute('autoplay'); try{v.pause();}catch(e){} } else play();
+  function play(){ if(!vidOn) return; var p=v.play&&v.play(); if(p&&p.catch) p.catch(function(){}); }
+  function loadVideo(){
+    if(reduce||saveData||!v.canPlayType||!v.canPlayType('video/mp4')) return;
+    var mob=window.matchMedia('(max-width:760px)').matches;
+    v.addEventListener('playing',ready);
+    v.addEventListener('error',function(){ v.classList.remove('ready'); vidOn=false; });
+    v.preload='auto'; v.src=mob?v.getAttribute('data-src-mobile'):v.getAttribute('data-src'); vidOn=true; play();
+  }
+  if(d.readyState==='complete') setTimeout(loadVideo,200); else window.addEventListener('load',function(){ setTimeout(loadVideo,200); });
   if('IntersectionObserver' in window && !reduce){
-    new IntersectionObserver(function(es){ es.forEach(function(e){ if(e.isIntersecting) play(); else v.pause(); }); }).observe(v);
+    new IntersectionObserver(function(es){ es.forEach(function(e){ if(!vidOn) return; if(e.isIntersecting) play(); else v.pause(); }); }).observe(v);
   }
 
   /* ---------------- Pilha 3D ---------------- */
