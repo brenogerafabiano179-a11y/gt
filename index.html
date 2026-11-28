@@ -10,6 +10,7 @@
 <meta property="og:type" content="website">
 <meta property="og:image" content="sign.jpg">
 <meta name="theme-color" content="#07090A">
+<script>document.documentElement.classList.add("js")</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sora:wght@200;300;400;500&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
@@ -747,6 +748,71 @@ h2.t{font-size:clamp(34px,3.9vw,60px);line-height:1.04;letter-spacing:-.04em}
   .proc-note{align-items:flex-start}
 }
 
+
+/* ---------- Tela de abertura (intro) ---------- */
+.intro{position:fixed;inset:0;z-index:200;background:#07090A;display:grid;place-items:center;overflow:hidden;transition:transform 1s cubic-bezier(.76,0,.24,1),visibility 0s 1s}
+html:not(.js) .intro{display:none}
+.intro.out{transform:translateY(-100%);visibility:hidden}
+.intro::after{content:"";position:absolute;left:0;right:0;bottom:0;height:1px;background:linear-gradient(90deg,transparent,#10B981 30%,#2DD4BF 70%,transparent);opacity:0;transition:opacity .3s}
+.intro.out::after{opacity:1}
+.i-grid{position:absolute;inset:-1px;background-image:linear-gradient(rgba(255,255,255,.045) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.045) 1px,transparent 1px);background-size:64px 64px;-webkit-mask-image:radial-gradient(55% 55% at 50% 50%,#000,transparent 80%);mask-image:radial-gradient(55% 55% at 50% 50%,#000,transparent 80%);opacity:0;animation:iFade 1.2s ease .1s forwards}
+.i-scan{position:absolute;left:0;right:0;top:0;height:22vh;background:linear-gradient(180deg,transparent,rgba(16,185,129,.035) 70%,rgba(45,212,191,.08) 98%,rgba(45,212,191,.55) 99.6%,transparent);-webkit-mask-image:linear-gradient(90deg,transparent,#000 25%,#000 75%,transparent);mask-image:linear-gradient(90deg,transparent,#000 25%,#000 75%,transparent);transform:translateY(-30vh);animation:iScan 2.2s cubic-bezier(.4,0,.2,1) .2s forwards;pointer-events:none}
+.i-glow{position:absolute;left:50%;top:50%;width:min(90vw,760px);aspect-ratio:1;transform:translate(-50%,-56%);background:radial-gradient(closest-side,rgba(16,185,129,.20),rgba(16,185,129,.05) 55%,transparent);opacity:0;animation:iFade 1.6s ease .3s forwards}
+.i-center{position:relative;display:grid;justify-items:center;text-align:center;transition:transform .9s cubic-bezier(.76,0,.24,1),opacity .6s ease,filter .6s ease}
+.intro.leaving .i-center{transform:scale(.94) translateY(-10px);opacity:0;filter:blur(6px)}
+.i-mark{position:relative;width:132px;height:132px;display:grid;place-items:center}
+.i-ring{position:absolute;inset:0;width:100%;height:100%;transform:rotate(-90deg)}
+.i-ring circle{fill:none;stroke-width:1}
+.i-ring .r0{stroke:rgba(255,255,255,.08)}
+.i-ring .r1{stroke:url(#iGrad);stroke-linecap:round;stroke-dasharray:390;stroke-dashoffset:390;animation:iDraw 1.6s cubic-bezier(.65,0,.35,1) .25s forwards}
+.i-orbit{position:absolute;inset:-14px;border-radius:50%;background:conic-gradient(from 0deg,transparent 0 70%,rgba(45,212,191,.0) 70%,rgba(45,212,191,.55) 96%,transparent 100%);-webkit-mask:radial-gradient(closest-side,transparent calc(100% - 2px),#000 calc(100% - 1px));mask:radial-gradient(closest-side,transparent calc(100% - 2px),#000 calc(100% - 1px));opacity:0;animation:iFade .6s ease 1.2s forwards,iSpin 3.2s linear 1.2s infinite}
+.i-bars{position:relative;display:flex;align-items:flex-end;gap:7px;height:56px}
+.i-bars i{width:13px;border-radius:3px;transform:scaleY(0);transform-origin:bottom;animation:iGrow .9s cubic-bezier(.2,.9,.25,1.15) forwards;position:relative;overflow:hidden}
+.i-bars i::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 30%,rgba(255,255,255,.75) 50%,transparent 70%);transform:translateY(120%);animation:iShine .9s ease 1.45s forwards}
+.i-bars i:nth-child(1){height:22px;background:rgba(16,185,129,.55);animation-delay:.45s}
+.i-bars i:nth-child(2){height:36px;background:rgba(16,185,129,.85);animation-delay:.58s}
+.i-bars i:nth-child(3){height:56px;background:#2DD4BF;animation-delay:.71s;box-shadow:0 0 24px rgba(45,212,191,.55)}
+.i-bars i:nth-child(2)::after{animation-delay:1.55s}.i-bars i:nth-child(3)::after{animation-delay:1.65s}
+.i-word{margin-top:34px;display:flex;gap:.28em;font:400 clamp(34px,5.4vw,58px)/1 "Sora","Segoe UI",system-ui,sans-serif;letter-spacing:-.04em;color:#F4F7F6}
+.i-word .w{display:inline-flex;overflow:hidden;padding:.06em 0 .12em}
+.i-word .w.t{color:#9AA5A2;font-weight:300}
+.i-word .c{display:inline-block;transform:translateY(110%);opacity:0;filter:blur(8px);animation:iUp .9s cubic-bezier(.2,.8,.2,1) forwards}
+.i-tag{margin-top:18px;font:500 11px/1 "IBM Plex Mono",ui-monospace,monospace;letter-spacing:.32em;text-transform:uppercase;color:#CDB892;opacity:0;animation:iTrack 1.4s cubic-bezier(.2,.8,.2,1) 1.55s forwards}
+.i-bar{margin-top:36px;width:180px;height:1px;background:rgba(255,255,255,.1);position:relative;overflow:hidden;opacity:0;animation:iFade .5s ease 1s forwards}
+.i-bar i{position:absolute;inset:0;background:linear-gradient(90deg,#10B981,#2DD4BF);transform-origin:left;transform:scaleX(0);transition:transform .5s cubic-bezier(.2,.8,.2,1)}
+.i-meta{position:absolute;inset:clamp(18px,3vw,32px);pointer-events:none;font:500 10.5px/1.4 "IBM Plex Mono",ui-monospace,monospace;letter-spacing:.18em;text-transform:uppercase;color:rgba(154,165,162,.7);opacity:0;animation:iFade 1s ease .6s forwards}
+.i-meta span{position:absolute;display:flex;align-items:center;gap:10px}
+.i-meta span:nth-child(1){left:0;top:0}.i-meta span:nth-child(2){right:0;top:0}.i-meta span:nth-child(3){left:0;bottom:0}.i-meta span:nth-child(4){right:0;bottom:0}
+.i-meta span:nth-child(1)::before{content:"";width:6px;height:6px;border-radius:50%;background:#10B981;box-shadow:0 0 0 3px rgba(16,185,129,.18)}
+.i-meta::before,.i-meta::after{content:"";position:absolute;left:0;right:0;height:1px;background:rgba(255,255,255,.07)}
+.i-meta::before{top:28px}.i-meta::after{bottom:28px}
+.intro.quick *{animation-duration:.5s!important;animation-delay:0s!important}
+.intro.quick .i-orbit{animation:none;opacity:0}
+@keyframes iFade{to{opacity:1}}
+@keyframes iScan{to{transform:translateY(110vh)}}
+@keyframes iDraw{to{stroke-dashoffset:0}}
+@keyframes iSpin{to{transform:rotate(360deg)}}
+@keyframes iGrow{to{transform:scaleY(1)}}
+@keyframes iShine{to{transform:translateY(-120%)}}
+@keyframes iUp{to{transform:none;opacity:1;filter:blur(0)}}
+@keyframes iTrack{from{opacity:0;letter-spacing:.6em}to{opacity:1;letter-spacing:.32em}}
+body.intro-lock{overflow:hidden}
+@media (max-width:760px){
+  .i-meta span:nth-child(2),.i-meta span:nth-child(4){display:none}
+  .i-mark{width:112px;height:112px}
+  .i-tag{font-size:10px;letter-spacing:.22em}
+  @keyframes iTrack{from{opacity:0;letter-spacing:.4em}to{opacity:1;letter-spacing:.22em}}
+}
+@media (prefers-reduced-motion:reduce){
+  .intro *{animation:none!important;transition:none!important}
+  .i-bars i,.i-word .c{transform:none;opacity:1;filter:none}
+  .i-ring .r1{stroke-dashoffset:0}
+  .i-grid,.i-glow,.i-meta,.i-tag,.i-bar{opacity:1}
+  .i-scan,.i-orbit{display:none}
+  .intro{transition:opacity .4s ease,visibility 0s .4s}
+  .intro.out{transform:none;opacity:0}
+}
+
 /* ---------- Entradas ---------- */
 .js .rv{opacity:0;transform:translateY(18px);transition:opacity .9s var(--ease),transform .9s var(--ease)}
 .js .rv.in{opacity:1;transform:none}
@@ -893,6 +959,48 @@ h2.t{font-size:clamp(34px,3.9vw,60px);line-height:1.04;letter-spacing:-.04em}
 </style>
 </head>
 <body>
+<div class="intro" id="intro" aria-hidden="true">
+  <div class="i-grid"></div>
+  <div class="i-glow"></div>
+  <div class="i-scan"></div>
+  <div class="i-meta"><span>Growthfy Tech</span><span>Engenharia de sistemas</span><span>Solutions · Products</span><span>growthfytech.com</span></div>
+  <div class="i-center">
+    <div class="i-mark">
+      <svg class="i-ring" viewBox="0 0 132 132"><defs><linearGradient id="iGrad" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#10B981"/><stop offset="1" stop-color="#2DD4BF"/></linearGradient></defs><circle class="r0" cx="66" cy="66" r="62"/><circle class="r1" cx="66" cy="66" r="62"/></svg>
+      <span class="i-orbit"></span>
+      <span class="i-bars"><i></i><i></i><i></i></span>
+    </div>
+    <div class="i-word" role="img" aria-label="Growthfy Tech"><span class="w"><span class="c" style="animation-delay:0.95s">G</span><span class="c" style="animation-delay:0.99s">r</span><span class="c" style="animation-delay:1.04s">o</span><span class="c" style="animation-delay:1.08s">w</span><span class="c" style="animation-delay:1.13s">t</span><span class="c" style="animation-delay:1.17s">h</span><span class="c" style="animation-delay:1.22s">f</span><span class="c" style="animation-delay:1.26s">y</span></span><span class="w t"><span class="c" style="animation-delay:1.39s">T</span><span class="c" style="animation-delay:1.43s">e</span><span class="c" style="animation-delay:1.48s">c</span><span class="c" style="animation-delay:1.52s">h</span></span></div>
+    <div class="i-tag">Engenharia de sistemas de gestão</div>
+    <div class="i-bar"><i id="iProg"></i></div>
+  </div>
+</div>
+<script>
+(function(){
+  var el=document.getElementById('intro'), prog=document.getElementById('iProg'), b=document.body;
+  var reduce=window.matchMedia('(prefers-reduced-motion: reduce)').matches, seen=false;
+  try{ seen=sessionStorage.getItem('gtIntro')==='1'; sessionStorage.setItem('gtIntro','1'); }catch(e){}
+  if(seen) el.classList.add('quick');
+  b.classList.add('intro-lock');
+  var t0=Date.now(), MIN=seen?700:(reduce?600:2700), MAX=seen?2500:5500, loaded=false, done=false, p=0;
+  function setP(x){ p=Math.max(p,x); prog.style.transform='scaleX('+p+')'; }
+  var tick=setInterval(function(){ if(!loaded) setP(Math.min(.88,p+ (.9-p)*.08)); },120);
+  function finish(){
+    if(done) return; done=true; clearInterval(tick); setP(1);
+    setTimeout(function(){
+      el.classList.add('leaving');
+      setTimeout(function(){
+        el.classList.add('out'); b.classList.remove('intro-lock');
+        window.__gtReady=true; window.dispatchEvent(new Event('gt:ready'));
+        setTimeout(function(){ if(el.parentNode) el.parentNode.removeChild(el); },1200);
+      }, reduce?0:380);
+    }, 250);
+  }
+  function onLoad(){ loaded=true; setP(1); var wait=Math.max(0,MIN-(Date.now()-t0)); setTimeout(finish,wait); }
+  if(document.readyState==='complete') onLoad(); else window.addEventListener('load',onLoad);
+  setTimeout(finish,MAX);
+})();
+</script>
 <a class="skip" href="#conteudo">Pular para o conteúdo</a>
 
 <header class="hdr" id="hdr">
@@ -1416,7 +1524,8 @@ h2.t{font-size:clamp(34px,3.9vw,60px);line-height:1.04;letter-spacing:-.04em}
 
   /* ---------------- Pilha 3D ---------------- */
   var stack=$('#stack'), sw=$('#stackwrap');
-  setTimeout(function(){ stack.classList.add('on'); sw.classList.add('on'); }, reduce?0:350);
+  function onReady(fn){ if(window.__gtReady) fn(); else window.addEventListener('gt:ready',fn,{once:true}); }
+  onReady(function(){ setTimeout(function(){ stack.classList.add('on'); sw.classList.add('on'); }, reduce?0:250); });
   if(fine && !reduce){
     var hero=$('#inicio'), tx=0, ty=0, cx=0, cy=0, raf=null;
     function loop(){ cx+=(tx-cx)*.08; cy+=(ty-cy)*.08; stack.style.transform='translate(-50%,-46%) rotateX('+(58-cy*6)+'deg) rotateZ('+(-40+cx*8)+'deg)'; if(Math.abs(tx-cx)>.001||Math.abs(ty-cy)>.001){ raf=requestAnimationFrame(loop);} else raf=null; }
@@ -1436,14 +1545,14 @@ h2.t{font-size:clamp(34px,3.9vw,60px);line-height:1.04;letter-spacing:-.04em}
   d.addEventListener('click',function(e){ if(mn.classList.contains('open') && !mn.contains(e.target)) setMenu(false); });
 
   /* ---------------- Entradas ---------------- */
-  var rv=$$('.rv, #track');
+  var rv=$$('.rv, #track').filter(function(el){ return !el.closest('.hero'); });
   function show(el){ el.classList.add('in'); }
   if(reduce || !('IntersectionObserver' in window)){ rv.forEach(show); }
   else {
     var io=new IntersectionObserver(function(es){ es.forEach(function(e){ if(e.isIntersecting){ show(e.target); io.unobserve(e.target); } }); },{rootMargin:'0px 0px -6% 0px',threshold:.04});
     rv.forEach(function(el){ io.observe(el); });
-    requestAnimationFrame(function(){ $$('.hero .rv').forEach(show); });
-  }
+  }  onReady(function(){ requestAnimationFrame(function(){ $$('.hero .rv').forEach(show); }); });
+
 
   /* ---------------- Seção ativa ---------------- */
   var links=$$('.nav a');
