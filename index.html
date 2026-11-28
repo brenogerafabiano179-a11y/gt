@@ -168,7 +168,10 @@ table{border-collapse:collapse}
 .fronts{margin-top:clamp(36px,5vh,64px);border-top:1px solid var(--line);display:grid;grid-template-columns:repeat(2,minmax(0,1fr)) auto;background:linear-gradient(180deg,rgba(7,9,10,0),rgba(7,9,10,.6))}
 .front{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:18px;align-items:center;padding:24px 28px 26px 0;transition:background-color .3s}
 .front + .front{padding-left:28px;border-left:1px solid var(--line)}
-.front .ix{font:500 11px var(--mono);color:var(--muted);letter-spacing:.08em}
+.front .ix{font:500 11px var(--mono);color:var(--em);letter-spacing:.08em}
+.front.f2 .ix{color:var(--tq)}
+.front b em{font:500 10px var(--mono);font-style:normal;letter-spacing:.1em;text-transform:uppercase;color:var(--em);border:1px solid rgba(16,185,129,.35);border-radius:999px;padding:2px 8px;margin-left:8px;vertical-align:2px;white-space:nowrap}
+.front.f2 b em{color:var(--tq);border-color:rgba(45,212,191,.35)}
 .front b{display:block;font:400 17px/1.3 var(--display);letter-spacing:-.015em}
 .front small{display:block;color:var(--muted);font-size:14.5px;margin-top:3px}
 .front svg{width:16px;height:16px;color:var(--muted);transition:transform .3s var(--ease),color .3s}
@@ -203,6 +206,7 @@ h2.t{font-size:clamp(34px,3.9vw,60px);line-height:1.04;letter-spacing:-.04em}
 .fr h3{font:400 24px/1.15 var(--display);letter-spacing:-.025em}
 .fr p{color:var(--fg2);font-size:15.5px}
 .fr ul{display:grid;gap:8px;margin-top:4px}
+.fr ul b{font:500 10.5px var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--fg);margin-right:6px}
 .fr li{display:flex;gap:10px;align-items:baseline;font-size:14.5px;color:var(--fg2)}
 .fr li::before{content:"";width:5px;height:5px;border-radius:1px;background:var(--em);flex:none;transform:translateY(-2px)}
 .fr .lnk{margin-top:auto;padding-top:10px}
@@ -879,6 +883,16 @@ body.intro-lock{overflow:hidden}
   .track{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:48px}
   .track::before,.track::after{display:none}
   .stp .gate{display:none}
+}
+@media (max-width:560px){
+  .track{row-gap:22px!important}
+  .model figure{min-height:210px}
+  .track .stp{display:grid;grid-template-columns:44px minmax(0,1fr);column-gap:14px;padding-right:0}
+  .track .stp>*{grid-column:2}
+  .track .stp .node{grid-column:1;grid-row:1/span 3;width:44px;height:44px;font-size:15px}
+  .track .stp h3{margin-top:8px;font-size:21px}
+  .track .stp p{margin-top:6px}
+  .track .stp .res{margin-top:12px;padding:9px 12px;max-width:none}
   .fgrid{grid-template-columns:repeat(3,minmax(0,1fr))}
   .fgrid > div:first-child{grid-column:1 / -1}
   .fronts{grid-template-columns:repeat(2,minmax(0,1fr))}
@@ -1085,9 +1099,9 @@ body.intro-lock{overflow:hidden}
   </div>
   <div class="wrap">
     <nav class="fronts rv d4" aria-label="As duas frentes da Growthfy">
-      <a class="front" href="#solutions"><span class="ix">01</span><span><b>Growthfy Solutions</b><small>Sistemas de gestão sob medida.</small></span>
+      <a class="front f1" href="#solutions"><span class="ix">01</span><span><b>Growthfy Solutions <em>Sob medida</em></b><small>Sistema desenvolvido para a operação da sua empresa.</small></span>
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
-      <a class="front" href="#products"><span class="ix">02</span><span><b>Growthfy Products</b><small>Produtos próprios por assinatura.</small></span>
+      <a class="front f2" href="#products"><span class="ix">02</span><span><b>Growthfy Products <em>Assinatura</em></b><small>Software pronto para um mercado. O primeiro é o Veliora.</small></span>
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
       <span class="meta"><span class="bars" aria-hidden="true"><i></i><i></i><i></i></span>GT—01</span>
     </nav>
@@ -1127,17 +1141,17 @@ body.intro-lock{overflow:hidden}
           <span class="n"><span>Frente 01</span><span>Sob medida</span></span>
           <span class="big" aria-hidden="true">01</span>
           <h3>Growthfy Solutions</h3>
-          <p>Sistemas desenvolvidos para a operação de uma empresa específica: os processos, as regras e os relatórios que ela realmente usa.</p>
-          <ul><li>Projeto a partir do diagnóstico</li><li>Escopo definido com a empresa</li><li>Evolução por etapas</li></ul>
-          <a class="lnk" href="#solutions">Ver sob medida <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+          <p>Sistema de gestão desenvolvido para a operação de uma empresa: seus processos, regras e relatórios.</p>
+          <ul><li><b>Para</b> empresas com processos próprios</li><li><b>Contrato</b> por projeto, com escopo</li><li><b>Exemplo</b> a distribuidora da demonstração</li></ul>
+          <a class="lnk" href="https://wa.me/5511921097121?text=Ol%C3%A1%2C%20quero%20falar%20sobre%20um%20sistema%20sob%20medida%20para%20a%20minha%20empresa." target="_blank" rel="noopener">Conversar sobre um sistema <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
         </article>
         <article class="rv d1">
           <span class="n"><span>Frente 02</span><span>Por assinatura</span></span>
           <span class="big" aria-hidden="true">02</span>
           <h3>Growthfy Products</h3>
-          <p>Produtos próprios, criados e mantidos pela Growthfy para necessidades específicas de um mercado. O primeiro é o Veliora.</p>
-          <ul><li>Produto pronto para usar</li><li>Assinatura mensal</li><li>Melhorias contínuas para assinantes</li></ul>
-          <a class="lnk" href="#products">Ver produtos <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+          <p>Softwares próprios, prontos para usar, mantidos pela Growthfy para um mercado.</p>
+          <ul><li><b>Para</b> um mercado específico</li><li><b>Contrato</b> assinatura mensal</li><li><b>Exemplo</b> Veliora, para odontologia</li></ul>
+          <a class="lnk" href="https://www.getveliora.tech" target="_blank" rel="noopener">Conhecer o Veliora <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
         </article>
       </div>
     </div>
@@ -1164,7 +1178,7 @@ body.intro-lock{overflow:hidden}
     <div class="split">
       <h2 id="t-sol" class="t rv">Um sistema construído para a forma como sua empresa funciona.</h2>
       <div>
-        <p class="p rv">Ter um sistema construído para a sua realidade significa que os processos, as regras, os acessos e os relatórios da sua empresa passam a funcionar dentro de uma mesma ferramenta, desenhada para ela.</p>
+        <p class="p rv">Processos, regras, acessos e relatórios da sua empresa reunidos em uma única ferramenta.</p>
       </div>
     </div>
 
@@ -1201,7 +1215,7 @@ body.intro-lock{overflow:hidden}
 
     <div class="demo-intro">
       <h3 class="rv">Explore um sistema de gestão funcionando.</h3>
-      <p class="rv d1">Demonstração interativa de um sistema para uma distribuidora fictícia. Navegue pelos módulos, filtre, selecione registros e altere permissões. Nada é salvo.</p>
+      <p class="rv d1">Sistema de uma distribuidora fictícia. Navegue pelos módulos, filtre e altere permissões. Nada é salvo.</p>
     </div>
     <ul class="whys" aria-label="O que observar na demonstração">
       <li class="rv"><code>01</code><span><b>Pedidos por etapa</b>A operação fica visível para quem precisa acompanhar.</span><button type="button" data-goto="atividades">Ver fluxo</button></li>
@@ -1234,7 +1248,7 @@ body.intro-lock{overflow:hidden}
     <div class="sid rv"><span class="id"><b>GT</b>—04</span><i></i><span class="nm">Aplicações possíveis</span></div>
     <div class="split">
       <h2 id="t-set" class="t rv">Cada setor pede um sistema diferente.</h2>
-      <p class="p rv d1">A tecnologia é desenhada a partir da operação. Cada empresa tem processos, regras e necessidades diferentes. Estes são quatro exemplos; o desenvolvimento sob medida não se limita a eles.</p>
+      <p class="p rv d1">Quatro exemplos de aplicação. O desenvolvimento sob medida não se limita a eles.</p>
     </div>
     <div class="sx">
       <div class="sx-tabs" role="tablist" aria-label="Setores">
@@ -1322,7 +1336,7 @@ body.intro-lock{overflow:hidden}
     <div class="sid rv"><span class="id"><b>GT</b>—05</span><i></i><span class="nm">Growthfy Products</span></div>
     <div class="split">
       <h2 id="t-prod" class="t rv">Produtos desenvolvidos para necessidades específicas.</h2>
-      <p class="p rv d1">A Growthfy Products desenvolve, mantém e comercializa softwares próprios por assinatura, criados para setores determinados. Definimos a evolução de cada produto e disponibilizamos melhorias continuamente aos assinantes.</p>
+      <p class="p rv d1">Softwares próprios por assinatura, criados para mercados específicos. Você assina e usa; a Growthfy mantém e evolui o produto.</p>
     </div>
 
     <div class="pf rv">
@@ -1330,7 +1344,7 @@ body.intro-lock{overflow:hidden}
         <a class="pf-item" role="listitem" href="#veliora"><span class="no">P—01</span><span class="nm"><span class="vl" aria-hidden="true">V</span><span><b>Veliora</b><small>Gestão para clínicas odontológicas · por assinatura</small></span></span><span class="pill live">Disponível</span></a>
         <div class="pf-item soon" role="listitem"><span class="no">P—02</span><span class="nm"><span class="gh" aria-hidden="true"></span><span><b>Próximo produto</b><small>Em definição</small></span></span><span class="pill dev">Em desenvolvimento</span></div>
       </div>
-      <div class="pf-msg"><small>Portfólio</small><p>Um portfólio em evolução. Desenvolvemos produtos próprios para resolver necessidades específicas de diferentes mercados.</p></div>
+      <div class="pf-msg"><small>Portfólio</small><p>Um portfólio em evolução, começando pelo Veliora.</p></div>
     </div>
 
     <div class="vshow" id="veliora">
