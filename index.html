@@ -668,6 +668,8 @@ h2.t{font-size:clamp(34px,3.9vw,60px);line-height:1.04;letter-spacing:-.04em}
 .approach{margin-top:clamp(72px,8vw,120px)}
 .ap-head h3{margin-top:18px;font-size:clamp(28px,2.8vw,42px);line-height:1.08;letter-spacing:-.035em;max-width:20ch}
 .princ{margin-top:40px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));column-gap:40px}
+.princ.p4{grid-template-columns:repeat(4,minmax(0,1fr));column-gap:32px}
+.princ.p4 li{grid-template-columns:minmax(0,1fr)!important;grid-template-rows:none}
 .princ li{padding:24px 0 26px;border-top:1px solid var(--line);display:grid;gap:8px;align-content:start}
 .princ code{font:500 11px var(--mono);color:var(--muted);letter-spacing:.06em}
 .princ b{font:400 19px/1.25 var(--display);letter-spacing:-.015em}
@@ -732,14 +734,14 @@ h2.t{font-size:clamp(34px,3.9vw,60px);line-height:1.04;letter-spacing:-.04em}
 }
 @media (max-width:1024px){
   .struct,.faq-wrap{grid-template-columns:minmax(0,1fr)}
-  .princ{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .princ,.princ.p4{grid-template-columns:repeat(2,minmax(0,1fr))}
   .track.t6{grid-template-columns:repeat(2,minmax(0,1fr))}
 }
 @media (max-width:760px){
   .layers li{grid-template-columns:36px minmax(0,1fr);gap:4px 12px;padding:14px 16px}
   .layers li span{grid-column:2}
   .layers li:nth-child(2){margin-left:12px}.layers li:nth-child(3){margin-left:24px}.layers li:nth-child(4){margin-left:36px}
-  .princ{grid-template-columns:minmax(0,1fr)}
+  .princ,.princ.p4{grid-template-columns:minmax(0,1fr)}
   .cmp{grid-template-columns:minmax(0,1fr)}
   .track.t6{grid-template-columns:minmax(0,1fr);row-gap:32px}
   .fq summary{grid-template-columns:minmax(0,1fr) 20px;font-size:16.5px}
@@ -1041,8 +1043,7 @@ body.intro-lock{overflow:hidden}
   <a class="it" href="#setores">Aplicações <span>GT—04</span></a>
   <a class="it" href="#products">Produtos <span>GT—05</span></a>
   <a class="it" href="#processo">Processo <span>GT—06</span></a>
-  <a class="it" href="#faq">Perguntas <span>GT—08</span></a>
-  <a class="it" href="#contato">Contato <span>GT—09</span></a>
+  <a class="it" href="#contato">Contato <span>GT—08</span></a>
   <a class="btn btn-pri" href="https://wa.me/5511921097121?text=Ol%C3%A1%2C%20quero%20falar%20sobre%20um%20sistema%20para%20a%20minha%20empresa." target="_blank" rel="noopener">Iniciar projeto</a>
 </nav>
 
@@ -1099,7 +1100,7 @@ body.intro-lock{overflow:hidden}
     <div class="sid rv"><span class="id"><b>GT</b>—02</span><i></i><span class="nm">A empresa</span></div>
     <div class="emp-top">
       <h2 id="t-emp" class="rv">Especialistas em sistemas de gestão. <span>Nada além disso.</span></h2>
-      <p class="p rv d1">A Growthfy Tech é uma empresa de tecnologia dedicada à engenharia e ao desenvolvimento de sistemas de gestão. Não somos agência nem prestadora de serviços digitais avulsos: desenvolvemos sistemas, em duas frentes complementares.</p>
+      <p class="p rv d1">A Growthfy Tech é uma empresa de tecnologia dedicada à engenharia e ao desenvolvimento de sistemas de gestão. Atuamos em duas frentes complementares: sistemas sob medida e produtos próprios.</p>
     </div>
 
     <div class="struct">
@@ -1146,13 +1147,11 @@ body.intro-lock{overflow:hidden}
         <span class="kick rv">Nossa abordagem</span>
         <h3 class="rv d1">Os princípios que orientam cada projeto.</h3>
       </div>
-      <ol class="princ">
-        <li class="rv"><code>A—01</code><b>Pensado a partir da operação</b><span>O sistema se adapta ao jeito que a empresa trabalha, não o contrário.</span></li>
+      <ol class="princ p4">
+        <li class="rv"><code>A—01</code><b>Pensado a partir da operação</b><span>Processos e regras do negócio passam a valer dentro do sistema.</span></li>
         <li class="rv d1"><code>A—02</code><b>Orientado a requisitos</b><span>O que será construído é definido e aprovado antes do desenvolvimento.</span></li>
-        <li class="rv d2"><code>A—03</code><b>Regras definidas por projeto</b><span>As regras do negócio passam a valer dentro do sistema.</span></li>
-        <li class="rv"><code>A—04</code><b>Acesso por responsabilidade</b><span>Perfis de acesso de acordo com a função de cada pessoa.</span></li>
-        <li class="rv d1"><code>A—05</code><b>Interfaces para quem usa</b><span>Telas organizadas para a rotina de cada usuário.</span></li>
-        <li class="rv d2"><code>A—06</code><b>Evolução conforme o negócio</b><span>O sistema pode crescer por etapas, conforme novas necessidades.</span></li>
+        <li class="rv d2"><code>A—03</code><b>Feito para quem usa</b><span>Telas e acessos organizados de acordo com a função de cada pessoa.</span></li>
+        <li class="rv d3"><code>A—04</code><b>Evolução por etapas</b><span>O sistema cresce conforme novas necessidades do negócio.</span></li>
       </ol>
     </div>
   </div>
@@ -1178,19 +1177,16 @@ body.intro-lock{overflow:hidden}
     <div class="matrix in-sol">
       <div class="mx-head">
         <h3 class="rv">Problemas que um sistema sob medida pode tratar.</h3>
-        <p class="p rv d1">Situações comuns em empresas que cresceram sem um sistema adequado. O que entra em cada projeto depende do diagnóstico e do escopo definido com a empresa.</p>
+        <p class="p rv d1">Situações comuns em empresas que cresceram sem um sistema adequado. O diagnóstico define o que tratar primeiro.</p>
       </div>
       <div class="mx" role="table" aria-label="Problemas comuns e como um sistema de gestão pode organizá-los">
         <div class="mx-cols" role="row"><span role="columnheader">Na operação</span><span aria-hidden="true"></span><span role="columnheader">Com um sistema de gestão</span></div>
         <div class="mx-row rv" role="row"><span class="pb" role="cell"><code>01</code>Informações descentralizadas</span><span class="arrow" aria-hidden="true"></span><span class="sl" role="cell">Dados reunidos em um só lugar</span></div>
-        <div class="mx-row rv" role="row"><span class="pb" role="cell"><code>02</code>Processos manuais</span><span class="arrow" aria-hidden="true"></span><span class="sl" role="cell">Etapas registradas e conduzidas pelo sistema</span></div>
-        <div class="mx-row rv" role="row"><span class="pb" role="cell"><code>03</code>Retrabalho</span><span class="arrow" aria-hidden="true"></span><span class="sl" role="cell">Informação registrada uma vez e usada por todas as áreas</span></div>
-        <div class="mx-row rv" role="row"><span class="pb" role="cell"><code>04</code>Falta de visibilidade operacional</span><span class="arrow" aria-hidden="true"></span><span class="sl" role="cell">Status de cada atividade visível para quem precisa</span></div>
-        <div class="mx-row rv" role="row"><span class="pb" role="cell"><code>05</code>Controles em planilhas</span><span class="arrow" aria-hidden="true"></span><span class="sl" role="cell">Cadastros e controles dentro do sistema</span></div>
-        <div class="mx-row rv" role="row"><span class="pb" role="cell"><code>06</code>Dificuldade de acompanhar resultados</span><span class="arrow" aria-hidden="true"></span><span class="sl" role="cell">Painéis e relatórios para quem decide</span></div>
-        <div class="mx-row rv" role="row"><span class="pb" role="cell"><code>07</code>Sistemas que não acompanham o crescimento</span><span class="arrow" aria-hidden="true"></span><span class="sl" role="cell">Um sistema que evolui por etapas com a empresa</span></div>
+        <div class="mx-row rv" role="row"><span class="pb" role="cell"><code>02</code>Processos manuais e retrabalho</span><span class="arrow" aria-hidden="true"></span><span class="sl" role="cell">Etapas conduzidas pelo sistema, informação registrada uma vez</span></div>
+        <div class="mx-row rv" role="row"><span class="pb" role="cell"><code>03</code>Falta de visibilidade operacional</span><span class="arrow" aria-hidden="true"></span><span class="sl" role="cell">Status, painéis e relatórios para quem decide</span></div>
+        <div class="mx-row rv" role="row"><span class="pb" role="cell"><code>04</code>Controles que não acompanham o crescimento</span><span class="arrow" aria-hidden="true"></span><span class="sl" role="cell">Um sistema que evolui por etapas com a empresa</span></div>
       </div>
-      <p class="mx-note rv">Não prometemos resolver tudo de uma vez: o diagnóstico mostra o que tratar primeiro e o que faz sentido para cada operação.</p>
+      
     </div>
 
     <div class="eng rv">
@@ -1386,18 +1382,16 @@ body.intro-lock{overflow:hidden}
   <div class="wrap">
     <div class="sid rv"><span class="id"><b>GT</b>—06</span><i></i><span class="nm">Como funciona um projeto</span></div>
     <div class="split">
-      <h2 id="t-proc" class="t rv">Como funciona um projeto, do primeiro contato à evolução.</h2>
+      <h2 id="t-proc" class="t rv">Como funciona um projeto, em quatro etapas.</h2>
       <p class="p rv d1">Você sabe o que acontece em cada etapa antes de seguirmos para a próxima. Nada é desenvolvido antes de o escopo estar aprovado.</p>
     </div>
-    <ol class="track t6" id="track">
-      <li class="stp rv"><span class="node">01</span><h3>Conversa inicial</h3><p>Entendemos o negócio e a necessidade que motivou o contato.</p><div class="res"><small>Resultado</small><b>Necessidade entendida</b></div></li>
-      <li class="stp rv d1"><span class="node">02</span><h3>Diagnóstico</h3><p>Compreendemos a operação, os problemas, os gargalos e os objetivos.</p><div class="res"><small>Resultado</small><b>Cenário mapeado</b></div></li>
-      <li class="stp rv d2"><span class="node">03</span><span class="gate"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="m5 12 4.5 4.5L19 7"/></svg>Você aprova</span><h3>Proposta e escopo</h3><p>Definimos entregáveis, etapas, condições e investimento.</p><div class="res"><small>Resultado</small><b>Proposta aprovada</b></div></li>
-      <li class="stp rv d3"><span class="node">04</span><h3>Desenvolvimento</h3><p>Construímos por etapas e validamos cada entrega com a sua participação.</p><div class="res"><small>Resultado</small><b>Entregas validadas</b></div></li>
-      <li class="stp rv"><span class="node">05</span><h3>Implantação</h3><p>Preparamos a utilização e disponibilizamos o sistema conforme o escopo.</p><div class="res"><small>Resultado</small><b>Sistema em uso</b></div></li>
-      <li class="stp rv d1"><span class="node">06</span><h3>Evolução</h3><p>Avaliamos melhorias e novas necessidades conforme o acordo.</p><div class="res"><small>Resultado</small><b>Próximos passos definidos</b></div></li>
+    <ol class="track" id="track">
+      <li class="stp rv"><span class="node">01</span><h3>Diagnóstico</h3><p>Conversa inicial e entendimento da operação, dos gargalos e dos objetivos.</p><div class="res"><small>Resultado</small><b>Cenário mapeado</b></div></li>
+      <li class="stp rv d1"><span class="node">02</span><span class="gate"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="m5 12 4.5 4.5L19 7"/></svg>Você aprova</span><h3>Escopo e aprovação</h3><p>Requisitos, entregáveis, etapas e investimento definidos na proposta.</p><div class="res"><small>Resultado</small><b>Proposta aprovada</b></div></li>
+      <li class="stp rv d2"><span class="node">03</span><h3>Desenvolvimento</h3><p>Construção por etapas, com cada entrega validada com a sua participação.</p><div class="res"><small>Resultado</small><b>Entregas validadas</b></div></li>
+      <li class="stp rv d3"><span class="node">04</span><h3>Implantação e evolução</h3><p>Sistema disponibilizado e melhorias futuras avaliadas conforme o acordo.</p><div class="res"><small>Resultado</small><b>Sistema em uso</b></div></li>
     </ol>
-    <p class="proc-note rv"><span class="dot"></span>Prazos e investimento são definidos na proposta, depois do diagnóstico. Não damos preço ou prazo sem conhecer o projeto.</p>
+    <p class="proc-note rv"><span class="dot"></span>Prazos e investimento são definidos na proposta, depois do diagnóstico.</p>
   </div>
 </section>
 
@@ -1408,7 +1402,7 @@ body.intro-lock{overflow:hidden}
     <div class="spec-wrap">
       <div>
         <h2 id="t-std" class="t rv">Critérios de qualidade de cada sistema.</h2>
-        <p class="p rv d1">Seis critérios que orientam os sistemas sob medida e os produtos próprios. Alguns valem para todo projeto; outros são definidos no escopo de cada sistema.</p>
+        <p class="p rv d1">Seis critérios que orientam os sistemas sob medida e os produtos próprios.</p>
         <div class="legend2 rv d2">
           <div><span class="ap std">Padrão</span><span>Aplicado em todos os sistemas.</span></div>
           <div><span class="ap esc">Conforme escopo</span><span>Definido em cada projeto ou produto.</span></div>
@@ -1418,40 +1412,20 @@ body.intro-lock{overflow:hidden}
         <div class="spec-h"><span>Especificação · Padrão Growthfy</span><span>P—01 a P—06</span></div>
         <div class="sp"><span class="id">P—01</span><h3><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M7 18h10a4 4 0 0 0 .6-7.95A6 6 0 0 0 6.1 9.2 4.5 4.5 0 0 0 7 18z"/></svg>Na nuvem</h3><p>Acesso pelo navegador, no escritório ou no celular, sem instalar programas.</p><span class="ap std">Padrão</span></div>
         <div class="sp"><span class="id">P—02</span><h3><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><circle cx="9" cy="8" r="3.2"/><path d="M3.5 19c.8-3.2 3-5 5.5-5s4.7 1.8 5.5 5M16 7h5M16 10.5h5M17.5 14h3.5"/></svg>Acessos por cargo</h3><p>Cada pessoa acessa o que precisa para o seu trabalho. Os perfis são definidos com a empresa.</p><span class="ap std">Padrão</span></div>
-        <div class="sp"><span class="id">P—03</span><h3><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M12 3 5 6v5c0 4.5 3 8.3 7 10 4-1.7 7-5.5 7-10V6l-7-3z"/></svg>Dados protegidos</h3><p>Acesso com login e controle por usuário. A política de cópias de segurança e de separação dos dados é definida em cada projeto e produto.</p><span class="ap esc">Conforme escopo</span></div>
-        <div class="sp"><span class="id">P—04</span><h3><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M12 3.5 13.8 9l5.7.3-4.5 3.5 1.6 5.5L12 15.1l-4.6 3.2L9 12.8 4.5 9.3l5.7-.3z"/></svg>Inteligência artificial</h3><p>Recursos de IA quando fazem sentido para a operação, como apoio a textos, cadastros e tarefas repetitivas.</p><span class="ap esc">Conforme escopo</span></div>
-        <div class="sp"><span class="id">P—05</span><h3><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M4 20V4M4 20h16M8 16v-4M12 16V8M16 16v-6"/></svg>Relatórios de verdade</h3><p>Relatórios desenhados a partir das decisões que a gestão precisa tomar, sem montar planilha no fim do mês.</p><span class="ap std">Padrão</span></div>
+        <div class="sp"><span class="id">P—03</span><h3><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M12 3 5 6v5c0 4.5 3 8.3 7 10 4-1.7 7-5.5 7-10V6l-7-3z"/></svg>Dados protegidos</h3><p>Login e controle por usuário. Cópias de segurança e separação dos dados definidas em cada projeto.</p><span class="ap esc">Conforme escopo</span></div>
+        <div class="sp"><span class="id">P—04</span><h3><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M12 3.5 13.8 9l5.7.3-4.5 3.5 1.6 5.5L12 15.1l-4.6 3.2L9 12.8 4.5 9.3l5.7-.3z"/></svg>Inteligência artificial</h3><p>IA quando faz sentido para a operação, como apoio a textos, cadastros e tarefas repetitivas.</p><span class="ap esc">Conforme escopo</span></div>
+        <div class="sp"><span class="id">P—05</span><h3><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M4 20V4M4 20h16M8 16v-4M12 16V8M16 16v-6"/></svg>Relatórios de verdade</h3><p>Relatórios desenhados a partir das decisões que a gestão precisa tomar.</p><span class="ap std">Padrão</span></div>
         <div class="sp"><span class="id">P—06</span><h3><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M4 17 10 11l4 4 6-7"/><path d="M15 8h5v5"/></svg>Evolução contínua</h3><p>Melhorias por etapas, sem recomeçar do zero. Nos produtos, as atualizações chegam aos assinantes.</p><span class="ap esc">Conforme escopo</span></div>
       </div>
     </div>
   </div>
 </section>
 
-<!-- ================= 08 FAQ ================= -->
-<section class="sec tight" id="faq" aria-labelledby="t-faq">
-  <div class="wrap">
-    <div class="sid rv"><span class="id"><b>GT</b>—08</span><i></i><span class="nm">Perguntas frequentes</span></div>
-    <div class="faq-wrap">
-      <div><h2 id="t-faq" class="t rv">Perguntas frequentes.</h2><p class="p rv d1">Respostas diretas sobre o que fazemos e como trabalhamos.</p></div>
-      <div class="faq">
-        <details class="fq rv"><summary><code>Q—01</code><span>O que a Growthfy Tech desenvolve?</span><i aria-hidden="true"></i></summary><p>Sistemas de gestão. Desenvolvemos sistemas sob medida para empresas (Growthfy Solutions) e produtos próprios por assinatura (Growthfy Products). Não fazemos sites, landing pages, lojas virtuais nem marketing.</p></details>
-        <details class="fq rv"><summary><code>Q—02</code><span>Qual é a diferença entre Growthfy Solutions e Growthfy Products?</span><i aria-hidden="true"></i></summary><p>Na Solutions, o sistema é desenvolvido para uma empresa específica, a partir da operação dela. Na Products, a Growthfy cria e mantém um software pronto para um setor, contratado por assinatura, como o Veliora.</p></details>
-        <details class="fq rv"><summary><code>Q—03</code><span>Como funciona o desenvolvimento de um sistema sob medida?</span><i aria-hidden="true"></i></summary><p>Começa com uma conversa e um diagnóstico da operação. Depois apresentamos uma proposta com escopo, etapas e investimento. Aprovada a proposta, desenvolvemos por etapas, validando com você, e implantamos conforme o escopo.</p></details>
-        <details class="fq rv"><summary><code>Q—04</code><span>É possível adaptar o sistema aos processos da minha empresa?</span><i aria-hidden="true"></i></summary><p>Sim. Esse é o ponto de partida do sob medida: o sistema é desenhado a partir dos seus processos e regras, dentro do escopo definido no projeto.</p></details>
-        <details class="fq rv"><summary><code>Q—05</code><span>Como é definido o investimento?</span><i aria-hidden="true"></i></summary><p>Depois do diagnóstico, de acordo com o escopo, a complexidade e as etapas do projeto. Por isso não informamos valores sem conhecer a necessidade.</p></details>
-        <details class="fq rv"><summary><code>Q—06</code><span>Como funciona a implantação?</span><i aria-hidden="true"></i></summary><p>Preparamos a utilização e disponibilizamos o sistema conforme o que foi acordado no escopo, que pode incluir migração de dados e acompanhamento inicial da equipe.</p></details>
-        <details class="fq rv"><summary><code>Q—07</code><span>A Growthfy também possui produtos próprios?</span><i aria-hidden="true"></i></summary><p>Sim. O primeiro é o Veliora, sistema de gestão para clínicas odontológicas, com teste grátis de 7 dias, sem cartão. O portfólio pode receber novos produtos ao longo do tempo.</p></details>
-        <details class="fq rv"><summary><code>Q—08</code><span>Como posso iniciar um projeto?</span><i aria-hidden="true"></i></summary><p>Pelo WhatsApp. Conte como sua operação funciona hoje e qual é a necessidade; a partir daí combinamos a conversa inicial.</p></details>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ================= 09 CONTATO ================= -->
+<!-- ================= 08 CONTATO ================= -->
 <section class="contact" id="contato" aria-labelledby="t-cont">
   <div class="bg" aria-hidden="true"></div>
   <div class="wrap">
-    <div class="sid rv"><span class="id"><b>GT</b>—09</span><i></i><span class="nm">Contato</span></div>
+    <div class="sid rv"><span class="id"><b>GT</b>—08</span><i></i><span class="nm">Contato</span></div>
     <div class="ct">
       <div>
         <h2 id="t-cont" class="rv">Vamos construir o próximo sistema da <span class="grad">sua empresa.</span></h2>
@@ -1471,7 +1445,6 @@ body.intro-lock{overflow:hidden}
         <ul class="chs">
           <li><span class="k">WhatsApp</span><a class="v" href="https://wa.me/5511921097121?text=Ol%C3%A1%2C%20quero%20falar%20sobre%20um%20sistema%20para%20a%20minha%20empresa." target="_blank" rel="noopener">+55 11 92109-7121</a><button class="copy" type="button" data-copy="+55 11 92109-7121" aria-label="Copiar WhatsApp">Copiar</button></li>
           <li><span class="k">Instagram</span><a class="v" href="https://www.instagram.com/growthfy.tech/" target="_blank" rel="noopener">@growthfy.tech</a><button class="copy" type="button" data-copy="@growthfy.tech" aria-label="Copiar Instagram">Copiar</button></li>
-          <li><span class="k">Site</span><a class="v" href="https://growthfytech.com" target="_blank" rel="noopener">growthfytech.com</a><button class="copy" type="button" data-copy="growthfytech.com" aria-label="Copiar site">Copiar</button></li>
         </ul>
       </div>
     </div>
@@ -1486,9 +1459,9 @@ body.intro-lock{overflow:hidden}
         <a class="brand" href="#inicio"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true" style="width:22px;height:22px"><rect x="2.5" y="13" width="4" height="8.5" rx="1" fill="#10B981" opacity=".55"/><rect x="10" y="8.5" width="4" height="13" rx="1" fill="#10B981" opacity=".8"/><rect x="17.5" y="3" width="4" height="18.5" rx="1" fill="#2DD4BF"/></svg>Growthfy <em>Tech</em></a>
         <p class="slogan">Sistemas que fazem sua empresa crescer.</p>
       </div>
-      <div><h4>Navegação</h4><ul><li><a href="#empresa">Empresa</a></li><li><a href="#solutions">Sob medida</a></li><li><a href="#setores">Aplicações</a></li><li><a href="#products">Produtos</a></li><li><a href="#processo">Processo</a></li><li><a href="#faq">Perguntas frequentes</a></li><li><a href="#contato">Contato</a></li></ul></div>
+      <div><h4>Navegação</h4><ul><li><a href="#empresa">Empresa</a></li><li><a href="#solutions">Sob medida</a></li><li><a href="#setores">Aplicações</a></li><li><a href="#products">Produtos</a></li><li><a href="#processo">Processo</a></li><li><a href="#contato">Contato</a></li></ul></div>
       <div><h4>Frentes</h4><ul><li><a href="#solutions">Growthfy Solutions</a></li><li><a href="#products">Growthfy Products</a></li><li><a href="https://www.getveliora.tech" target="_blank" rel="noopener">Veliora</a></li></ul></div>
-      <div><h4>Contato</h4><ul><li><a href="https://wa.me/5511921097121" target="_blank" rel="noopener">WhatsApp +55 11 92109-7121</a></li><li><a href="https://www.instagram.com/growthfy.tech/" target="_blank" rel="noopener">Instagram @growthfy.tech</a></li><li><a href="https://growthfytech.com" target="_blank" rel="noopener">growthfytech.com</a></li></ul></div>
+      <div><h4>Contato</h4><ul><li><a href="https://wa.me/5511921097121" target="_blank" rel="noopener">WhatsApp +55 11 92109-7121</a></li><li><a href="https://www.instagram.com/growthfy.tech/" target="_blank" rel="noopener">Instagram @growthfy.tech</a></li></ul></div>
     </div>
     <div class="fbot"><span>© 2026 Growthfy Tech. Todos os direitos reservados.</span><span class="r"><span class="bars" aria-hidden="true"><i></i><i></i><i></i></span>Sistemas de gestão · sob medida e produtos próprios</span></div>
   </div>
