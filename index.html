@@ -8,7 +8,15 @@
 <meta property="og:title" content="Growthfy Tech — Sistemas que fazem sua empresa crescer.">
 <meta property="og:description" content="Sistemas de gestão sob medida e produtos próprios por assinatura.">
 <meta property="og:type" content="website">
-<meta property="og:image" content="sign.jpg">
+<meta property="og:image" content="https://gt-woad.vercel.app/og-growthfy.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:url" content="https://gt-woad.vercel.app/">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:site_name" content="Growthfy Tech">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://gt-woad.vercel.app/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Crect width='24' height='24' rx='5' fill='%2307090A'/%3E%3Crect x='4' y='13' width='4' height='7' rx='1' fill='%2310B981' opacity='.6'/%3E%3Crect x='10' y='9' width='4' height='11' rx='1' fill='%2310B981' opacity='.85'/%3E%3Crect x='16' y='4' width='4' height='16' rx='1' fill='%232DD4BF'/%3E%3C/svg%3E">
 <meta name="theme-color" content="#07090A">
 <script>document.documentElement.classList.add("js")</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -26,7 +34,7 @@
    ========================================================================== */
 :root{
   --bg:#07090A; --s1:#0D1112; --s2:#141A1B; --s3:#1B2324;
-  --fg:#F4F7F6; --fg2:rgba(244,247,246,.78); --muted:#9AA5A2; --dim:rgba(154,165,162,.62);
+  --fg:#F4F7F6; --fg2:rgba(244,247,246,.78); --muted:#9AA5A2; --dim:rgba(154,165,162,.8);
   --line:rgba(255,255,255,.11); --line2:rgba(255,255,255,.06);
   --em:#10B981; --tq:#2DD4BF; --gold:#CDB892;
   --display:"Sora","Segoe UI",system-ui,sans-serif;
@@ -306,8 +314,8 @@ h2.t{font-size:clamp(34px,3.9vw,60px);line-height:1.04;letter-spacing:-.04em}
 .eside .foot{margin-top:auto;padding:12px 10px 4px;font-size:11.5px;color:var(--dim);border-top:1px solid var(--line2)}
 .emain{display:flex;flex-direction:column;min-width:0;min-height:0}
 .etop{display:flex;align-items:center;justify-content:space-between;gap:14px;padding:16px 22px;border-bottom:1px solid rgba(255,255,255,.06)}
-.etop h5{font:500 18px var(--display);letter-spacing:-.015em}
-.etop h5 small{display:block;font:400 12.5px var(--body);color:var(--muted);margin-top:2px;letter-spacing:0}
+.etop h4{font:500 18px var(--display);letter-spacing:-.015em}
+.etop h4 small{display:block;font:400 12.5px var(--body);color:var(--muted);margin-top:2px;letter-spacing:0}
 .etop .r{display:flex;align-items:center;gap:10px}
 .etop .av{width:30px;height:30px;border-radius:50%;background:#1d2a2b;display:grid;place-items:center;font-size:11px;font-weight:500;color:var(--fg2)}
 .msel{display:none}
@@ -360,7 +368,7 @@ h2.t{font-size:clamp(34px,3.9vw,60px);line-height:1.04;letter-spacing:-.04em}
 .st.atr{background:rgba(248,113,113,.12);color:#f8a5a5}
 .withdet{display:grid;grid-template-columns:minmax(0,1fr) 270px;gap:14px;align-items:start}
 .det{border:1px solid rgba(255,255,255,.08);border-radius:10px;background:#0D1314;padding:16px;position:sticky;top:0;animation:paneIn .35s var(--ease)}
-.det h6{font:500 16px var(--display);letter-spacing:-.01em}
+.det h5{font:500 16px var(--display);letter-spacing:-.01em}
 .det .sub{font-size:12.5px;color:var(--muted);margin-top:2px}
 .det dl{margin:14px 0 0;display:grid;gap:8px}
 .det dl div{display:flex;justify-content:space-between;gap:10px;font-size:13px;border-top:1px solid var(--line2);padding-top:8px}
@@ -376,8 +384,8 @@ h2.t{font-size:clamp(34px,3.9vw,60px);line-height:1.04;letter-spacing:-.04em}
 .det .empty{color:var(--muted);font-size:13.5px;text-align:center;padding:30px 0}
 .kan{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
 .lane{background:rgba(255,255,255,.015);border:1px solid rgba(255,255,255,.05);border-radius:10px;padding:10px;min-width:0}
-.lane h6{margin:2px 4px 10px;display:flex;justify-content:space-between;align-items:center;font:500 10.5px var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
-.lane h6 em{font-style:normal;color:var(--fg2);background:rgba(255,255,255,.06);border-radius:999px;padding:1px 8px}
+.lane h5{margin:2px 4px 10px;display:flex;justify-content:space-between;align-items:center;font:500 10.5px var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+.lane h5 em{font-style:normal;color:var(--fg2);background:rgba(255,255,255,.06);border-radius:999px;padding:1px 8px}
 .kc{display:block;width:100%;text-align:left;background:#111819;border:1px solid rgba(255,255,255,.07);border-radius:10px;padding:11px;transition:border-color .2s,transform .2s}
 .kc + .kc{margin-top:8px}
 .kc:hover{border-color:rgba(255,255,255,.2);transform:translateY(-1px)}
@@ -546,8 +554,8 @@ h2.t{font-size:clamp(34px,3.9vw,60px);line-height:1.04;letter-spacing:-.04em}
 .pt code{font:400 12px var(--mono);color:var(--muted)}
 .funnel{display:grid;grid-template-columns:repeat(7,minmax(118px,1fr));gap:8px;overflow-x:auto;padding-bottom:4px}
 .fcol{background:rgba(255,255,255,.015);border:1px solid rgba(255,255,255,.05);border-radius:10px;padding:8px;min-width:0}
-.fcol h6{margin:2px 2px 8px;display:flex;justify-content:space-between;font:500 9.5px var(--mono);letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
-.fcol h6 em{font-style:normal;color:var(--fg2)}
+.fcol h5{margin:2px 2px 8px;display:flex;justify-content:space-between;font:500 9.5px var(--mono);letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+.fcol h5 em{font-style:normal;color:var(--fg2)}
 .fc{background:#111819;border:1px solid rgba(255,255,255,.07);border-radius:6px;padding:8px;font-size:12px}
 .fc + .fc{margin-top:6px}
 .fc b{display:block;font-weight:500;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
@@ -647,7 +655,7 @@ h2.t{font-size:clamp(34px,3.9vw,60px);line-height:1.04;letter-spacing:-.04em}
 .ftr{border-top:1px solid var(--line2);padding:56px 0 calc(28px + env(safe-area-inset-bottom,0px))}
 .fgrid{display:grid;grid-template-columns:minmax(0,4fr) repeat(3,minmax(0,2fr));gap:40px}
 .fgrid .slogan{margin-top:16px;color:var(--muted);font-size:15px;max-width:30ch}
-.fgrid h4{font:500 10.5px var(--mono);letter-spacing:.16em;text-transform:uppercase;color:var(--gold);margin-bottom:16px}
+.fgrid h3{font:500 10.5px var(--mono);letter-spacing:.16em;text-transform:uppercase;color:var(--gold);margin-bottom:16px}
 .fgrid li + li{margin-top:10px}
 .fgrid li a{font-size:14.5px;color:var(--fg2);transition:color .25s}
 .fgrid li a:hover{color:var(--fg)}
@@ -711,20 +719,6 @@ h2.t{font-size:clamp(34px,3.9vw,60px);line-height:1.04;letter-spacing:-.04em}
 .proc-note a{margin-left:auto;display:inline-flex;align-items:center;gap:6px;color:var(--em);font-weight:500;white-space:nowrap;transition:gap .25s var(--ease)}
 .proc-note a:hover{gap:10px}
 .proc-note a svg{width:15px;height:15px}
-.faq-wrap{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:clamp(40px,6vw,96px);align-items:start}
-.faq-wrap .p{margin-top:20px;max-width:32ch}
-.faq{border-top:1px solid var(--line)}
-.fq{border-bottom:1px solid var(--line)}
-.fq summary{list-style:none;cursor:pointer;display:grid;grid-template-columns:64px minmax(0,1fr) 20px;gap:12px;align-items:center;padding:20px 0;font:400 18px/1.35 var(--display);letter-spacing:-.012em;transition:color .25s}
-.fq summary::-webkit-details-marker{display:none}
-.fq summary:hover{color:#fff}
-.fq summary code{font:500 11px var(--mono);color:var(--muted)}
-.fq summary i{position:relative;width:14px;height:14px}
-.fq summary i::before,.fq summary i::after{content:"";position:absolute;left:0;top:6.5px;width:14px;height:1.5px;background:var(--fg2);transition:transform .3s var(--ease)}
-.fq summary i::after{transform:rotate(90deg)}
-.fq[open] summary i::after{transform:rotate(0)}
-.fq[open] summary{color:var(--em)}
-.fq p{padding:0 32px 22px 76px;color:var(--fg2);font-size:15.5px;max-width:68ch}
 .intents{display:grid}
 .intent{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 16px;align-items:center;padding:18px 20px;border-bottom:1px solid var(--line2);transition:background-color .3s}
 .intent:hover{background:rgba(16,185,129,.06)}
@@ -740,7 +734,7 @@ h2.t{font-size:clamp(34px,3.9vw,60px);line-height:1.04;letter-spacing:-.04em}
   .whys{grid-template-columns:minmax(0,1fr)}
 }
 @media (max-width:1024px){
-  .struct,.faq-wrap{grid-template-columns:minmax(0,1fr)}
+  .struct{grid-template-columns:minmax(0,1fr)}
   .princ,.princ.p4{grid-template-columns:repeat(2,minmax(0,1fr))}
   .track.t6{grid-template-columns:repeat(2,minmax(0,1fr))}
 }
@@ -751,9 +745,6 @@ h2.t{font-size:clamp(34px,3.9vw,60px);line-height:1.04;letter-spacing:-.04em}
   .princ,.princ.p4{grid-template-columns:minmax(0,1fr)}
   .cmp{grid-template-columns:minmax(0,1fr)}
   .track.t6{grid-template-columns:minmax(0,1fr);row-gap:32px}
-  .fq summary{grid-template-columns:minmax(0,1fr) 20px;font-size:16.5px}
-  .fq summary code{display:none}
-  .fq p{padding:0 0 20px}
   .proc-note{align-items:flex-start}
   .proc-note>span:not(.dot){flex:1 1 0;min-width:0}
 }
@@ -1257,7 +1248,7 @@ body.intro-lock{overflow:hidden}
         <div class="erp">
           <nav class="eside" aria-label="Módulos da demonstração" id="erpNav"></nav>
           <div class="emain">
-            <div class="etop"><h5 id="erpTitle">Painel</h5><div class="r"><span class="demo-tag"><span class="dot"></span>Demonstração · dados fictícios</span><span class="av" aria-hidden="true">GN</span></div></div>
+            <div class="etop"><h4 id="erpTitle">Painel</h4><div class="r"><span class="demo-tag"><span class="dot"></span>Demonstração · dados fictícios</span><span class="av" aria-hidden="true">GN</span></div></div>
             <div class="ebody" id="erpBody" aria-live="polite"></div>
           </div>
         </div>
@@ -1368,9 +1359,9 @@ body.intro-lock{overflow:hidden}
     </div>
 
     <div class="pf rv">
-      <div class="pf-list" role="list" aria-label="Portfólio Growthfy Products">
-        <a class="pf-item" role="listitem" href="#veliora"><span class="no">P—01</span><span class="nm"><span class="vl" aria-hidden="true">V</span><span><b>Veliora</b><small>Gestão para clínicas odontológicas · por assinatura</small></span></span><span class="pill live">Disponível</span></a>
-        <div class="pf-item soon" role="listitem"><span class="no">P—02</span><span class="nm"><span class="gh" aria-hidden="true"></span><span><b>Próximo produto</b><small>Em definição</small></span></span><span class="pill dev">Em desenvolvimento</span></div>
+      <div class="pf-list" aria-label="Portfólio Growthfy Products">
+        <a class="pf-item" href="#veliora"><span class="no">P—01</span><span class="nm"><span class="vl" aria-hidden="true">V</span><span><b>Veliora</b><small>Gestão para clínicas odontológicas · por assinatura</small></span></span><span class="pill live">Disponível</span></a>
+        <div class="pf-item soon"><span class="no">P—02</span><span class="nm"><span class="gh" aria-hidden="true"></span><span><b>Próximo produto</b><small>Em definição</small></span></span><span class="pill dev">Em desenvolvimento</span></div>
       </div>
       <div class="pf-msg"><small>Portfólio</small><p>Um portfólio em evolução, começando pelo Veliora.</p></div>
     </div>
@@ -1397,7 +1388,7 @@ body.intro-lock{overflow:hidden}
             <div class="vapp">
               <nav class="vside" aria-label="Menu do Veliora (demonstração)" id="vNav"></nav>
               <div class="vmain">
-                <div class="etop"><h5 id="vTitle">Dashboard</h5><div class="r"><span class="demo-tag">Dados de exemplo</span><span class="av" aria-hidden="true">DR</span></div></div>
+                <div class="etop"><h4 id="vTitle">Dashboard</h4><div class="r"><span class="demo-tag">Dados de exemplo</span><span class="av" aria-hidden="true">DR</span></div></div>
                 <div class="ebody" id="vBody" aria-live="polite"></div>
               </div>
             </div>
@@ -1501,9 +1492,9 @@ body.intro-lock{overflow:hidden}
         <a class="brand" href="#inicio"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true" style="width:22px;height:22px"><rect x="2.5" y="13" width="4" height="8.5" rx="1" fill="#10B981" opacity=".55"/><rect x="10" y="8.5" width="4" height="13" rx="1" fill="#10B981" opacity=".8"/><rect x="17.5" y="3" width="4" height="18.5" rx="1" fill="#2DD4BF"/></svg>Growthfy <em>Tech</em></a>
         <p class="slogan">Sistemas que fazem sua empresa crescer.</p>
       </div>
-      <div><h4>Navegação</h4><ul><li><a href="#empresa">Empresa</a></li><li><a href="#solutions">Sob medida</a></li><li><a href="#setores">Aplicações</a></li><li><a href="#products">Produtos</a></li><li><a href="#processo">Processo</a></li><li><a href="#contato">Contato</a></li></ul></div>
-      <div><h4>Frentes</h4><ul><li><a href="#solutions">Growthfy Solutions</a></li><li><a href="#products">Growthfy Products</a></li><li><a href="https://www.getveliora.tech" target="_blank" rel="noopener">Veliora</a></li></ul></div>
-      <div><h4>Contato</h4><ul><li><a href="https://wa.me/5511921097121?text=Ol%C3%A1%21%20Conheci%20a%20Growthfy%20Tech%20pelo%20site%20e%20gostaria%20de%20conversar%20sobre%20o%20desenvolvimento%20de%20um%20sistema%20de%20gest%C3%A3o%20para%20minha%20empresa." target="_blank" rel="noopener">WhatsApp +55 11 92109-7121</a></li><li><a href="https://www.instagram.com/growthfy.tech/" target="_blank" rel="noopener">Instagram @growthfy.tech</a></li></ul></div>
+      <div><h3>Navegação</h3><ul><li><a href="#empresa">Empresa</a></li><li><a href="#solutions">Sob medida</a></li><li><a href="#setores">Aplicações</a></li><li><a href="#products">Produtos</a></li><li><a href="#processo">Processo</a></li><li><a href="#contato">Contato</a></li></ul></div>
+      <div><h3>Frentes</h3><ul><li><a href="#solutions">Growthfy Solutions</a></li><li><a href="#products">Growthfy Products</a></li><li><a href="https://www.getveliora.tech" target="_blank" rel="noopener">Veliora</a></li></ul></div>
+      <div><h3>Contato</h3><ul><li><a href="https://wa.me/5511921097121?text=Ol%C3%A1%21%20Conheci%20a%20Growthfy%20Tech%20pelo%20site%20e%20gostaria%20de%20conversar%20sobre%20o%20desenvolvimento%20de%20um%20sistema%20de%20gest%C3%A3o%20para%20minha%20empresa." target="_blank" rel="noopener">WhatsApp +55 11 92109-7121</a></li><li><a href="https://www.instagram.com/growthfy.tech/" target="_blank" rel="noopener">Instagram @growthfy.tech</a></li></ul></div>
     </div>
     <div class="fbot"><span>© 2026 Growthfy Tech. Todos os direitos reservados.</span><span class="r"><span class="bars" aria-hidden="true"><i></i><i></i><i></i></span>Sistemas de gestão · sob medida e produtos próprios</span></div>
   </div>
@@ -1589,7 +1580,7 @@ body.intro-lock{overflow:hidden}
 
   /* ---------------- Seção ativa ---------------- */
   var links=$$('.nav a');
-  var map={inicio:'',empresa:'empresa',solutions:'solutions',setores:'solutions',products:'products',processo:'processo',padrao:'processo',faq:'contato',contato:'contato'};
+  var map={inicio:'',empresa:'empresa',solutions:'solutions',setores:'solutions',products:'products',processo:'processo',padrao:'processo',contato:'contato'};
   if('IntersectionObserver' in window){
     var so=new IntersectionObserver(function(es){ es.forEach(function(e){ if(e.isIntersecting){ var id=map[e.target.id]; links.forEach(function(a){ a.classList.toggle('on', a.getAttribute('href')==='#'+id); }); } }); },{rootMargin:'-45% 0px -50% 0px'});
     Object.keys(map).forEach(function(id){ var s=d.getElementById(id); if(s) so.observe(s); });
@@ -1700,7 +1691,7 @@ body.intro-lock{overflow:hidden}
       var rows=list.map(function(p){return '<tr tabindex="0" data-ped="'+p.id+'" aria-selected="'+(p.id===S.psel)+'"><td>'+p.id+'</td><td>'+esc(p.cli)+'</td><td class="hm">'+p.vend+'</td><td class="hs">'+p.data+'</td><td class="v">'+brl(p.valor)+'</td><td>'+stTag(p.status)+'</td></tr>';}).join('')||'<tr><td colspan="6" style="color:var(--muted)">Nenhum pedido nesta etapa.</td></tr>';
       var det='';
       if(sel){ var i=FLOW.indexOf(sel.status);
-        det='<aside class="det"><h6>'+sel.id+'</h6><p class="sub">'+esc(sel.cli)+'</p><dl><div><dt>Valor</dt><dd>'+brl(sel.valor)+'</dd></div><div><dt>Vendedor</dt><dd>'+sel.vend+'</dd></div><div><dt>Data</dt><dd>'+sel.data+'</dd></div>'+(sel.valor>Number(S.cfg.lim)&&S.cfg.aprov?'<div><dt>Regra</dt><dd style="color:var(--gold)">Exige aprovação do gestor</dd></div>':'')+'</dl>'+
+        det='<aside class="det"><h5>'+sel.id+'</h5><p class="sub">'+esc(sel.cli)+'</p><dl><div><dt>Valor</dt><dd>'+brl(sel.valor)+'</dd></div><div><dt>Vendedor</dt><dd>'+sel.vend+'</dd></div><div><dt>Data</dt><dd>'+sel.data+'</dd></div>'+(sel.valor>Number(S.cfg.lim)&&S.cfg.aprov?'<div><dt>Regra</dt><dd style="color:var(--gold)">Exige aprovação do gestor</dd></div>':'')+'</dl>'+
           '<ol class="tl">'+FLOW.map(function(s,j){return '<li class="'+(j<=i?'ok':'')+'"><span>'+s+'</span></li>';}).join('')+'</ol>'+
           '<button type="button" class="act" data-adv="'+sel.id+'"'+(i>=3?' disabled':'')+'>'+(i>=3?'Pedido entregue':'Avançar para '+FLOW[i+1])+'</button></aside>';
       } else det='<aside class="det"><p class="empty">Selecione um pedido</p></aside>';
@@ -1712,7 +1703,7 @@ body.intro-lock{overflow:hidden}
       var sel=DB.clientes.filter(function(c){return c.id===S.csel;})[0];
       var ped=sel?DB.pedidos.filter(function(p){return p.cli===sel.nome;}):[];
       var rows=list.map(function(c){return '<tr tabindex="0" data-cli="'+c.id+'" aria-selected="'+(c.id===S.csel)+'"><td>'+c.id+'</td><td>'+esc(c.nome)+'</td><td class="hs">'+c.cidade+'</td><td class="hm">'+c.seg+'</td><td>'+stTag(c.status)+'</td></tr>';}).join('')||'<tr><td colspan="5" style="color:var(--muted)">Nenhum cliente encontrado.</td></tr>';
-      var det=sel?'<aside class="det"><h6>'+esc(sel.nome)+'</h6><p class="sub">'+sel.id+' · '+sel.seg+'</p><dl><div><dt>Cidade</dt><dd>'+sel.cidade+'</dd></div><div><dt>Responsável</dt><dd>'+sel.resp+'</dd></div><div><dt>Cliente desde</dt><dd>'+sel.desde+'</dd></div><div><dt>Pedidos recentes</dt><dd>'+ped.length+'</dd></div><div><dt>Volume recente</dt><dd>'+brl(ped.reduce(function(a,p){return a+p.valor;},0))+'</dd></div></dl></aside>':'<aside class="det"><p class="empty">Selecione um cliente</p></aside>';
+      var det=sel?'<aside class="det"><h5>'+esc(sel.nome)+'</h5><p class="sub">'+sel.id+' · '+sel.seg+'</p><dl><div><dt>Cidade</dt><dd>'+sel.cidade+'</dd></div><div><dt>Responsável</dt><dd>'+sel.resp+'</dd></div><div><dt>Cliente desde</dt><dd>'+sel.desde+'</dd></div><div><dt>Pedidos recentes</dt><dd>'+ped.length+'</dd></div><div><dt>Volume recente</dt><dd>'+brl(ped.reduce(function(a,p){return a+p.valor;},0))+'</dd></div></dl></aside>':'<aside class="det"><p class="empty">Selecione um cliente</p></aside>';
       return '<div class="toolbar"><label class="search"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="11" cy="11" r="6"/><path d="m20 20-4-4"/></svg><span class="sr">Buscar cliente</span><input id="cq" type="search" placeholder="Buscar cliente…" value="'+esc(S.cq)+'" autocomplete="off"></label>'+
         '<div class="chips" role="group" aria-label="Filtrar clientes">'+['Todos','Ativo','Inativo'].map(function(x){return '<button type="button" data-cseg="'+x+'" aria-pressed="'+(S.cseg===x)+'">'+(x==='Todos'?'Todos':x+'s')+'</button>';}).join('')+'</div></div>'+
         '<div class="withdet"><div class="card" style="padding:4px 6px"><table class="tbl"><thead><tr><th>Código</th><th>Cliente</th><th class="hs">Cidade</th><th class="hm">Segmento</th><th>Status</th></tr></thead><tbody>'+rows+'</tbody></table></div>'+det+'</div>';
@@ -1724,7 +1715,7 @@ body.intro-lock{overflow:hidden}
         return tg+adv+'<div class="card" style="padding:4px 6px"><table class="tbl"><thead><tr><th>Pedido</th><th>Cliente</th><th class="hm">Vendedor</th><th>Etapa</th></tr></thead><tbody>'+DB.pedidos.map(function(p){return '<tr tabindex="0" data-asel="'+p.id+'" aria-selected="'+(p.id===S.asel)+'"><td>'+p.id+'</td><td>'+esc(p.cli)+'</td><td class="hm">'+p.vend+'</td><td>'+stTag(p.status)+'</td></tr>';}).join('')+'</tbody></table></div>';
       }
       return tg+adv+'<div class="kan">'+FLOW.map(function(s){ var it=DB.pedidos.filter(function(p){return p.status===s;});
-        return '<div class="lane"><h6>'+s+' <em>'+it.length+'</em></h6>'+it.map(function(p){return '<button type="button" class="kc" data-asel="'+p.id+'" aria-pressed="'+(p.id===S.asel)+'"><b>'+esc(p.cli)+'</b><small><span>'+p.id+'</span><span>'+brl(p.valor)+'</span></small></button>';}).join('')+'</div>';}).join('')+'</div>';
+        return '<div class="lane"><h5>'+s+' <em>'+it.length+'</em></h5>'+it.map(function(p){return '<button type="button" class="kc" data-asel="'+p.id+'" aria-pressed="'+(p.id===S.asel)+'"><b>'+esc(p.cli)+'</b><small><span>'+p.id+'</span><span>'+brl(p.valor)+'</span></small></button>';}).join('')+'</div>';}).join('')+'</div>';
     },
     financeiro:function(){
       var L=DB[S.fin], ab=L.filter(function(t){return t.status!=='Pago';}).reduce(function(a,t){return a+t.valor;},0), at=L.filter(function(t){return t.status==='Atrasado';}).length, pg=L.filter(function(t){return t.status==='Pago';}).reduce(function(a,t){return a+t.valor;},0);
@@ -1841,7 +1832,7 @@ body.intro-lock{overflow:hidden}
       return '<div class="toolbar"><label class="search"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="11" cy="11" r="6"/><path d="m20 20-4-4"/></svg><span class="sr">Buscar paciente</span><input id="vq" type="search" placeholder="Buscar paciente…" value="'+esc(VS.q)+'" autocomplete="off"></label><span style="font-size:12.5px;color:var(--muted)">'+L.length+' de '+PAC.length+' pacientes</span></div>'+
       '<div class="card" style="padding:4px 10px"><div class="pt-list">'+(L.map(function(p){var ini=p.n.split(' ').map(function(x){return x[0];}).join(''); return '<div class="pt"><span class="av">'+ini+'</span><span><b>'+p.n+'</b><small>Última visita: '+p.u+'</small></span><code>'+p.t+'</code><span class="st '+(p.t==='Finalizado'?'ent':p.t==='Em tratamento'?'exp':'novo')+'">'+(p.t==='Finalizado'?'Alta':'Ativo')+'</span></div>';}).join('')||'<p style="padding:20px 0;color:var(--muted);font-size:13.5px">Nenhum paciente encontrado.</p>')+'</div></div>'; },
     funil:function(){ var C=[['Novo Paciente',['Pedro Alves'],1],['Avaliação',['Mariana Souza','Vítor S.'],0],['Orçamento',['Beatriz Lima'],1],['Aprovado',['Ana C.'],0],['Em Tratamento',['Rafael Teixeira','João P.'],0],['Finalizado',['Carolina Melo'],0],['Retorno',['Lucas Andrade'],0]];
-      return '<p style="font-size:13px;color:var(--muted);margin-bottom:12px">O card avança conforme o paciente é cadastrado, avaliado, aprova o orçamento e conclui o tratamento.</p><div class="funnel">'+C.map(function(c){return '<div class="fcol"><h6>'+c[0]+' <em>'+c[1].length+'</em></h6>'+c[1].map(function(n,i){return '<div class="fc'+(c[2]&&!i?' hl':'')+'"><b>'+n+'</b><small>exemplo</small></div>';}).join('')+'</div>';}).join('')+'</div>'; },
+      return '<p style="font-size:13px;color:var(--muted);margin-bottom:12px">O card avança conforme o paciente é cadastrado, avaliado, aprova o orçamento e conclui o tratamento.</p><div class="funnel">'+C.map(function(c){return '<div class="fcol"><h5>'+c[0]+' <em>'+c[1].length+'</em></h5>'+c[1].map(function(n,i){return '<div class="fc'+(c[2]&&!i?' hl':'')+'"><b>'+n+'</b><small>exemplo</small></div>';}).join('')+'</div>';}).join('')+'</div>'; },
     odonto:function(){ function row(a,b,low){ var h='<div class="arch">'; for(var n=a;n<=b;n++){ var c=TEETH[n]||''; h+='<button type="button" class="tooth '+(low?'low ':'')+c+'" data-tooth="'+n+'" aria-pressed="'+(VS.tooth===n)+'" aria-label="Dente '+n+(c?': '+TDESC[c]:'')+'">'+n+'</button>'; } return h+'</div>'; }
       var c=TEETH[VS.tooth];
       return '<div class="odo"><div class="legend"><span><i style="background:#f8a5a5"></i>Cárie</span><span><i style="background:var(--tq)"></i>Restauração</span><span><i style="background:var(--gold)"></i>Tratamento indicado</span></div>'+row(1,16,false)+row(17,32,true)+
